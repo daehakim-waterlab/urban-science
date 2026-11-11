@@ -1,0 +1,22 @@
+# Table of contents: https://jupyterbook.org/en/stable/structure/toc.html
+# The chapters follow the order of topics in Bettencourt (2021), so each chapter can be read next to
+# the book chapter with the same number, but every title and all content are original.
+format: jb-book
+root: intro
+parts:
+  - caption: "Part I: Foundations"
+    chapters:
+      - file: chapters/ch01_cities_as_objects_of_science
+      - file: chapters/ch02_classical_models_and_urban_boundaries
+  - caption: "Part II: Scaling, statistics and diversity"
+    chapters:
+      - file: chapters/ch03_networks_and_urban_scaling
+      - file: chapters/ch04_deviations_from_scaling_and_city_identity
+      - file: chapters/ch05_diversity_and_urban_productivity
+      - file: chapters/ch06_neighborhoods_and_human_development
+  - caption: "Part III: History, systems and growth"
+    chapters:
+      - file: chapters/ch07_early_settlements_and_urban_history
+      - file: chapters/ch08_systems_of_cities_and_geographic_regularities
+      - file: chapters/ch09_growth_information_and_institutions
+      - file: chapters/ch10_purposes_of_cities_and_challenges_ahead
