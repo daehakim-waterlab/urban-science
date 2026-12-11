@@ -1,0 +1,6 @@
+{# Keep this book out of search engines: it stays online at its address but is no longer listed on the lab homepage (2026-12). #}
+{% extends "!layout.html" %}
+{% block extrahead %}
+{{ super() }}
+<meta name="robots" content="noindex, nofollow">
+{% endblock %}

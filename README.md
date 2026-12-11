@@ -2,6 +2,8 @@
 
 Graduate study notes for the Urban Science course, Department of Civil Engineering, Jeonbuk National University. They accompany the course textbook, Bettencourt, L. M. A. (2021), *Introduction to Urban Science: Evidence and Theory of Cities as Complex Systems*, MIT Press: chapter N here follows the topics of chapter N of the book.
 
+Since December 2026 the book is no longer listed on the lab homepage and asks search engines not to index it (`_templates/layout.html`); it stays online at its address.
+
 **Read it at <https://hydroclimatol.com/urban-science/>** · [PDF](https://hydroclimatol.com/urban-science/urban-science.pdf)
 
 Built with [Jupyter Book](https://jupyterbook.org/) 1.x, with the same setup as the [Physical Hydrology](https://github.com/daehakim-waterlab/physical-hydrology) book.
